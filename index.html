@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Firebase-Project</title>
+    <link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"  crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+<div class="nav">
+<h1><i class="fa-solid fa-floppy-disk"></i> SaveIt</h1>
+<button onclick="logut()" class="logout">Log Out   <i class="fas fa-sign-out-alt"></i></button>
+</div>
+<div class="main">
+<div class="left">
+ <h1> Save Your Data Here</h1>
+  <p>SaveIt is a simple and secure web app that lets users sign up, log in, and save their <br> personal items to the cloud using Firebase. Each user can manage their own item list  privately <br>SaveIt – your personal online locker to safely add, view, and manage items anytime. <br> with a clean and modern UI</p>
+  <button class="add-item-btn">Add Items</button>
+<div id="popup" class="popup hidden">
+  <div class="popup-content">
+    <h2>Add Item</h2>
+
+    <label for="img-url">Image URL:</label>
+    <input id="img-url" type="text" placeholder="Enter image URL" class="input-img" />
+
+    <label for="item-name">Item Name:</label>
+    <input id="item-name" type="text" placeholder="Enter item name" class="input-name" />
+
+    <label for="item-desc">Item Description</label>
+    <textarea id="item-desc" placeholder="Enter item description" class="input-desc"></textarea>
+
+    <button id="sub" class="submit-btn">Submit</button>
+    <button class="close-btn">&times;</button>
+  </div>
+</div>
+
+</div>
+<div class="right">
+ 
+    <img src="https://eumaxindia.com/wp-content/uploads/2023/07/Web-Development.png" alt="">
+</div>
+</div>
+
+<div id="card-container" class="card-container">
+  
+  </div>
+
+
+    <script type="module" src="main.js"></script>
+    
+</body>
+</html>
